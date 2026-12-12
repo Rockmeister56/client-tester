@@ -1,5 +1,5 @@
 // Botemia Bridge for Rochelle Chacon Real Estate Group
-// Generated: 12/12/2026, 1:54:34 PM
+// Generated: 12/12/2026, 2:15:09 PM
 // Client ID: rochelle-chacon-real-estate-group
 // Version: 5.8 - LISTENER MODE (FINAL)
 
@@ -23,7 +23,7 @@
                 "triggerPhraseLegacy": "let's get started"
             },
             "emailConfig": {"bridgeMode":"normal","prospectEmailTemplateId":"template_8kx812d","leadEmailTemplateId":"template_uix9cyx","demoMockupUrl":"","loanOfficerEmail":"rochelle@rochellesellsoc.com","ccEmail":"","emailSubject":"New Pre-Qual Lead: {{firstName}} {{lastName}}","clientEmail":"mobilewise.ai@gmail.com","supportPhone":"949-228-5263","emailTriggers":[],"phoneTriggers":[]},
-            "splashScreen": {"serviceLine":"Anything you need, I'm always here","presentsText":"Meet:","enabled":true,"agentId":"agent_9c43ad70717e3b22","title":" Rochelle","subtitle":"Here to  Always Help","openingMessage":"Hello!","liveAvatar":{"scale":84,"x":0,"y":-16},"liveAvatarMobile":{"scale":77,"x":-9,"y":-48},"tessVideoUrl":"https://fcgbusobfdwnpoqyuzoe.supabase.co/storage/v1/object/public/splash-screens/uploads/rochelle-chacon-real-estate-group/1797094211412-lemon-slice_9a1db.mp4","preloaderAudioData":"","tessVideoFit":"cover","tessVideoZoom":100,"tessVideoPosX":0,"tessVideoPosY":3,"tickerKeywords":"What's My Home Worth?, Free Home Valuation, Buying a Home, Selling Your Home, First-Time Buyers, Schedule a Showing, Open Houses This Weekend, New Listings, Relocating Here, Investment Properties, Luxury Homes, New Construction, Downsizing & 55+ Communities, Rentals & Property Management, Get Pre-Approved","tickerSpeed":100,"tickerStyle":{"edge":"#000000","middle":"#0b3838","line":"#20c4c4","text":"#ffffff","icon":"✦"},"gradientCenter":"#148f8f","gradientOuter":"#06363d","mobileSheet":{"enabled":true,"gradientTop":"#0f6b6b","gradientBottom":"#000000"},"primaryButton":{"text":"Meet Rochelle,  Your real estate expert :)","gradientTop":"#20c4c4","gradientBottom":"#0e8080","hoverTop":"#24dcdc","hoverBottom":"#108f8f","textColor":"#ffffff"},"secondaryButton":{"text":"Just Browsing","gradientTop":"#3a4050","gradientBottom":"#2a2e3a","hoverTop":"#41485a","hoverBottom":"#303442","textColor":"#ffffff"},"persistentButton":{"enabled":true,"position":"bottom-right","action":"activate-tess","gradientTop":"#000000","gradientBottom":"#000000","label":"Standing By"},"branding":{"name":"","logo":"","logoBarBg":"white"}},
+            "splashScreen": {"serviceLine":"Anything you need, I'm always here","presentsText":"Meet:","enabled":true,"agentId":"agent_9c43ad70717e3b22","title":" Rochelle","subtitle":"Here to  Always Help","openingMessage":"Hello!","ringColor":"#14b8a6","liveAvatar":{"scale":84,"x":0,"y":-16},"liveAvatarMobile":{"scale":77,"x":-9,"y":-48},"tessVideoUrl":"https://fcgbusobfdwnpoqyuzoe.supabase.co/storage/v1/object/public/splash-screens/uploads/rochelle-chacon-real-estate-group/1797094211412-lemon-slice_9a1db.mp4","preloaderAudioData":"","tessVideoFit":"cover","tessVideoZoom":112,"tessVideoPosX":0,"tessVideoPosY":11,"tickerKeywords":"What's My Home Worth?, Free Home Valuation, Buying a Home, Selling Your Home, First-Time Buyers, Schedule a Showing, Open Houses This Weekend, New Listings, Relocating Here, Investment Properties, Luxury Homes, New Construction, Downsizing & 55+ Communities, Rentals & Property Management, Get Pre-Approved","tickerSpeed":100,"tickerStyle":{"edge":"#000000","middle":"#0b3838","line":"#20c4c4","text":"#ffffff","icon":"✦"},"gradientCenter":"#148f8f","gradientOuter":"#06363d","mobileSheet":{"enabled":true,"gradientTop":"#0f6b6b","gradientBottom":"#000000"},"primaryButton":{"text":"Meet Rochelle,  Your real estate expert :)","gradientTop":"#20c4c4","gradientBottom":"#0e8080","hoverTop":"#24dcdc","hoverBottom":"#108f8f","textColor":"#ffffff"},"secondaryButton":{"text":"Just Browsing","gradientTop":"#3a4050","gradientBottom":"#2a2e3a","hoverTop":"#41485a","hoverBottom":"#303442","textColor":"#ffffff"},"persistentButton":{"enabled":true,"position":"bottom-right","action":"activate-tess","gradientTop":"#000000","gradientBottom":"#000000","label":"Standing By"},"branding":{"name":"","logo":"","logoBarBg":"white"}},
             "smartScreen": {"action":"showBestMatch","images":[]},
             "testimonial": {"groups":[]},
             "videoVault": {"videos":[]},
@@ -96,8 +96,8 @@
             width: 175px; height: 175px; margin: 0 auto 20px;
             border-radius: 50%; overflow: hidden;
             background: #000;
-            border: 3px solid rgba(248,196,0,0.85);
-            box-shadow: 0 0 0 6px rgba(248,196,0,0.12), 0 20px 40px rgba(0,0,0,0.5);
+            border: 3px solid rgba(20,184,166,0.85);
+            box-shadow: 0 0 0 6px rgba(20,184,166,0.12), 0 20px 40px rgba(0,0,0,0.5);
             display: flex; align-items: center; justify-content: center;
             position: relative;
         }
@@ -152,14 +152,14 @@
             position: absolute; inset: 0;
             border-radius: 50%; overflow: hidden;
             background: #000;
-            border: 3px solid rgba(248,196,0,0.85);
-            box-shadow: 0 0 0 6px rgba(248,196,0,0.12), 0 10px 30px rgba(0,0,0,0.5);
+            border: 3px solid rgba(20,184,166,0.85);
+            box-shadow: 0 0 0 6px rgba(20,184,166,0.12), 0 10px 30px rgba(0,0,0,0.5);
             display: flex; align-items: center; justify-content: center;
         }
         #main-widget-close-btn {
             position: absolute; top: -6px; right: -6px;
             width: 26px; height: 26px; border-radius: 50%;
-            background: #0a1a2f; border: 2px solid #f8c400; color: #f8c400;
+            background: #0a1a2f; border: 2px solid #14b8a6; color: #14b8a6;
             display: flex; align-items: center; justify-content: center;
             font-size: 14px; font-weight: bold; cursor: pointer;
             z-index: 1000000;
@@ -179,7 +179,7 @@
         }
 
         @media (max-width: 480px) {
-            #main-widget-outer { width: 120px; height: 120px; bottom: 16px; right: 16px; }
+            #main-widget-outer { width: 120px; height: 120px; bottom: 31px; right: 16px; }
             #persistent-avatar-btn { width: 120px !important; height: 120px !important; }
             #main-widget-circle-wrap lemon-slice-widget { 
                 width: 160px !important; 
@@ -2103,6 +2103,7 @@
 
     // Tess in the circle: the splash video, or the logo if there is no video.
     var av = sheet.querySelector('.mw-avatar');
+    if (/^#[0-9a-f]{6}$/i.test(config.ringColor || '')) av.style.borderColor = config.ringColor;
     if (config.tessVideoUrl) {
         var v = document.createElement('video');
         v.src = config.tessVideoUrl; v.autoplay = true; v.muted = true; v.loop = true; v.playsInline = true;
@@ -2501,8 +2502,9 @@
         avatarBtn.id = 'persistent-avatar-btn';
         let positionStyles = '';
         
-        if(position === 'bottom-left') positionStyles = 'bottom: 20px; left: 20px;';
-        else if(position === 'bottom-right') positionStyles = 'bottom: 20px; right: 20px;';
+        var mwBtm = window.innerWidth <= 480 ? 35 : 20; // 12-12o: clear the phone menu bar
+        if(position === 'bottom-left') positionStyles = 'bottom: ' + mwBtm + 'px; left: 20px;';
+        else if(position === 'bottom-right') positionStyles = 'bottom: ' + mwBtm + 'px; right: 20px;';
         else if(position === 'middle-left') positionStyles = 'top: 50%; left: 20px; transform: translateY(-50%);';
         else if(position === 'middle-right') positionStyles = 'top: 50%; right: 20px; transform: translateY(-50%);';
         
