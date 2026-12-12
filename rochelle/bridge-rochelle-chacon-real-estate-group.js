@@ -1,5 +1,5 @@
 // Botemia Bridge for Rochelle Chacon Real Estate Group
-// Generated: 12/12/2026, 1:30:26 PM
+// Generated: 12/12/2026, 1:40:36 PM
 // Client ID: rochelle-chacon-real-estate-group
 // Version: 5.8 - LISTENER MODE (FINAL)
 
@@ -187,7 +187,8 @@
                 /* Dropped her down 5px on mobile too */
                 top: 45px !important; 
                 left: -2px !important; 
-                transform: translate(calc(5px + var(--mw-live-mx, 0px)), var(--mw-live-my, 0px)) scale(var(--mw-live-mscale, 1)) !important;
+                /* 12-12m: -20px left/up so the real phone matches the dashboard preview */
+                transform: translate(calc(-15px + var(--mw-live-mx, 0px)), calc(-20px + var(--mw-live-my, 0px))) scale(var(--mw-live-mscale, 1)) !important;
                 zoom: 0.90;
             }
         }
