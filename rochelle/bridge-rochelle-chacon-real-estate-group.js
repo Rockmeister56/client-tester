@@ -1,5 +1,5 @@
 // Botemia Bridge for Rochelle Chacon Real Estate Group
-// Generated: 12/12/2026, 2:19:39 PM
+// Generated: 12/12/2026, 2:37:31 PM
 // Client ID: rochelle-chacon-real-estate-group
 // Version: 5.8 - LISTENER MODE (FINAL)
 
@@ -23,7 +23,7 @@
                 "triggerPhraseLegacy": "let's get started"
             },
             "emailConfig": {"bridgeMode":"normal","prospectEmailTemplateId":"template_8kx812d","leadEmailTemplateId":"template_uix9cyx","demoMockupUrl":"","loanOfficerEmail":"rochelle@rochellesellsoc.com","ccEmail":"","emailSubject":"New Pre-Qual Lead: {{firstName}} {{lastName}}","clientEmail":"mobilewise.ai@gmail.com","supportPhone":"949-228-5263","emailTriggers":[],"phoneTriggers":[]},
-            "splashScreen": {"serviceLine":"Anything you need, I'm always here","presentsText":"Meet:","enabled":true,"agentId":"agent_9c43ad70717e3b22","title":" Rochelle","subtitle":"Here to  Always Help","openingMessage":"Hello!","ringColor":"#14b8a6","liveAvatar":{"scale":84,"x":0,"y":-16},"liveAvatarMobile":{"scale":77,"x":-9,"y":-48},"tessVideoUrl":"https://fcgbusobfdwnpoqyuzoe.supabase.co/storage/v1/object/public/splash-screens/uploads/rochelle-chacon-real-estate-group/1797094211412-lemon-slice_9a1db.mp4","preloaderAudioData":"","tessVideoFit":"cover","tessVideoZoom":112,"tessVideoPosX":0,"tessVideoPosY":11,"tickerKeywords":"What's My Home Worth?, Free Home Valuation, Buying a Home, Selling Your Home, First-Time Buyers, Schedule a Showing, Open Houses This Weekend, New Listings, Relocating Here, Investment Properties, Luxury Homes, New Construction, Downsizing & 55+ Communities, Rentals & Property Management, Get Pre-Approved","tickerSpeed":100,"tickerStyle":{"edge":"#000000","middle":"#0b3838","line":"#20c4c4","text":"#ffffff","icon":"✦"},"gradientCenter":"#148f8f","gradientOuter":"#06363d","mobileSheet":{"enabled":true,"gradientTop":"#0f6b6b","gradientBottom":"#000000"},"primaryButton":{"text":"Meet Rochelle,  Your real estate expert :)","gradientTop":"#20c4c4","gradientBottom":"#0e8080","hoverTop":"#24dcdc","hoverBottom":"#108f8f","textColor":"#ffffff"},"secondaryButton":{"text":"Just Browsing","gradientTop":"#3a4050","gradientBottom":"#2a2e3a","hoverTop":"#41485a","hoverBottom":"#303442","textColor":"#ffffff"},"persistentButton":{"enabled":true,"position":"bottom-right","action":"activate-tess","gradientTop":"#000000","gradientBottom":"#000000","label":"Need Help?  "},"branding":{"name":"","logo":"","logoBarBg":"white"}},
+            "splashScreen": {"serviceLine":"Anything you need, I'm always here","presentsText":"Meet:","enabled":true,"agentId":"agent_9c43ad70717e3b22","title":" Rochelle","subtitle":"Here to  Always Help","openingMessage":"Hello!","ringColor":"#f8c400","liveAvatar":{"scale":84,"x":0,"y":-16},"liveAvatarMobile":{"scale":77,"x":-9,"y":-48},"tessVideoUrl":"https://fcgbusobfdwnpoqyuzoe.supabase.co/storage/v1/object/public/splash-screens/uploads/rochelle-chacon-real-estate-group/1797094211412-lemon-slice_9a1db.mp4","preloaderAudioData":"","tessVideoFit":"cover","tessVideoZoom":100,"tessVideoPosX":0,"tessVideoPosY":3,"tickerKeywords":"What's My Home Worth?, Free Home Valuation, Buying a Home, Selling Your Home, First-Time Buyers, Schedule a Showing, Open Houses This Weekend, New Listings, Relocating Here, Investment Properties, Luxury Homes, New Construction, Downsizing & 55+ Communities, Rentals & Property Management, Get Pre-Approved","tickerSpeed":100,"tickerStyle":{"edge":"#000000","middle":"#0b3838","line":"#20c4c4","text":"#ffffff","icon":"✦"},"gradientCenter":"#148f8f","gradientOuter":"#06363d","mobileSheet":{"enabled":true,"gradientTop":"#0f6b6b","gradientBottom":"#000000"},"primaryButton":{"text":"Meet Rochelle,  Your real estate expert :)","gradientTop":"#20c4c4","gradientBottom":"#0e8080","hoverTop":"#24dcdc","hoverBottom":"#108f8f","textColor":"#ffffff"},"secondaryButton":{"text":"Just Browsing","gradientTop":"#3a4050","gradientBottom":"#2a2e3a","hoverTop":"#41485a","hoverBottom":"#303442","textColor":"#ffffff"},"persistentButton":{"enabled":true,"position":"bottom-right","action":"activate-tess","gradientTop":"#000000","gradientBottom":"#000000","label":"I'm Here!"},"branding":{"name":"","logo":"","logoBarBg":"white"}},
             "smartScreen": {"action":"showBestMatch","images":[]},
             "testimonial": {"groups":[]},
             "videoVault": {"videos":[]},
@@ -96,8 +96,8 @@
             width: 175px; height: 175px; margin: 0 auto 20px;
             border-radius: 50%; overflow: hidden;
             background: #000;
-            border: 3px solid rgba(20,184,166,0.85);
-            box-shadow: 0 0 0 6px rgba(20,184,166,0.12), 0 20px 40px rgba(0,0,0,0.5);
+            border: 3px solid rgba(248,196,0,0.85);
+            box-shadow: 0 0 0 6px rgba(248,196,0,0.12), 0 20px 40px rgba(0,0,0,0.5);
             display: flex; align-items: center; justify-content: center;
             position: relative;
         }
@@ -146,20 +146,22 @@
             width: 220px; height: 220px;
             z-index: 999998;
         }
+        #main-widget-outer.mw-has-controls { bottom: 64px; }
+        #main-widget-outer.mw-has-controls #main-widget-close-btn { display: none !important; }
         #persistent-avatar-btn { width: 150px !important; height: 150px !important; }
         #persistent-avatar-btn video, #persistent-avatar-btn img { width: 100% !important; height: 100% !important; }
         #main-widget-circle-wrap {
             position: absolute; inset: 0;
             border-radius: 50%; overflow: hidden;
             background: #000;
-            border: 3px solid rgba(20,184,166,0.85);
-            box-shadow: 0 0 0 6px rgba(20,184,166,0.12), 0 10px 30px rgba(0,0,0,0.5);
+            border: 3px solid rgba(248,196,0,0.85);
+            box-shadow: 0 0 0 6px rgba(248,196,0,0.12), 0 10px 30px rgba(0,0,0,0.5);
             display: flex; align-items: center; justify-content: center;
         }
         #main-widget-close-btn {
             position: absolute; top: -6px; right: -6px;
             width: 26px; height: 26px; border-radius: 50%;
-            background: #0a1a2f; border: 2px solid #14b8a6; color: #14b8a6;
+            background: #0a1a2f; border: 2px solid #f8c400; color: #f8c400;
             display: flex; align-items: center; justify-content: center;
             font-size: 14px; font-weight: bold; cursor: pointer;
             z-index: 1000000;
@@ -180,6 +182,8 @@
 
         @media (max-width: 480px) {
             #main-widget-outer { width: 120px; height: 120px; bottom: 31px; right: 16px; }
+            #main-widget-outer.mw-has-controls { bottom: 70px; }
+            #mw-live-controls button { padding: 5px 10px !important; font-size: 12px !important; }
             #persistent-avatar-btn { width: 120px !important; height: 120px !important; }
             #main-widget-circle-wrap lemon-slice-widget { 
                 width: 160px !important; 
@@ -2159,6 +2163,70 @@
     setTimeout(function () { sheet.classList.add('mw-open'); }, delay == null ? 1500 : delay);
 }
 
+    function mwAddLiveControls(outer, wrap, closeBtn) {
+    var ring = (window.BotemiaConfig && window.BotemiaConfig.modules && window.BotemiaConfig.modules.splashScreen && window.BotemiaConfig.modules.splashScreen.ringColor) || '#f8c400';
+    if (!/^#[0-9a-f]{6}$/i.test(ring)) ring = '#f8c400';
+    var r = parseInt(ring.slice(1, 3), 16), g = parseInt(ring.slice(3, 5), 16), b = parseInt(ring.slice(5, 7), 16);
+    var ink = (r * 299 + g * 587 + b * 114) / 1000 > 150 ? '#0a0f1e' : '#ffffff';
+    var PAUSE_LIMIT_MS = 3 * 60 * 1000;
+    var old = document.getElementById('mw-live-controls'); if (old) old.remove();
+    outer.classList.add('mw-has-controls');
+
+    var bar = document.createElement('div');
+    bar.id = 'mw-live-controls';
+    bar.style.cssText = 'position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:10px;display:flex;gap:8px;z-index:3;white-space:nowrap;';
+    var btnCss = 'display:flex;align-items:center;gap:5px;padding:7px 14px;border-radius:20px;font:600 13px/1 Arial,sans-serif;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.35);';
+    var pauseBtn = document.createElement('button');
+    pauseBtn.type = 'button';
+    pauseBtn.style.cssText = btnCss + 'background:' + ring + ';color:' + ink + ';border:none;';
+    var quitBtn = document.createElement('button');
+    quitBtn.type = 'button';
+    quitBtn.style.cssText = btnCss + 'background:#0a1a2f;color:#fff;border:1.5px solid ' + ring + ';';
+    quitBtn.textContent = '\u2715 Quit';
+    bar.appendChild(pauseBtn); bar.appendChild(quitBtn);
+    outer.appendChild(bar);
+
+    var veil = document.createElement('div');
+    veil.id = 'mw-paused-veil';
+    veil.style.cssText = 'position:absolute;inset:0;z-index:4;display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:rgba(0,0,0,.55);color:#fff;font:600 13px Arial,sans-serif;cursor:pointer;border-radius:50%;';
+    veil.innerHTML = '<div style="width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;background:' + ring + ';color:' + ink + ';">\u25B6</div><div>Paused</div>';
+    wrap.appendChild(veil);
+
+    function setLabel() { pauseBtn.textContent = window.mwPaused ? '\u25B6 Resume' : '\u275A\u275A Pause'; }
+    function pause() {
+        if (window.mwPaused || !window.mainWidget) return;
+        window.mwPaused = true;
+        try { window.mainWidget.micOff && window.mainWidget.micOff(); } catch (e) {}
+        try { window.mainWidget.mute && window.mainWidget.mute(); } catch (e) {}
+        try { var sr = window.mainWidget.shadowRoot; if (sr) sr.querySelectorAll('video,audio').forEach(function (m) { m.muted = true; }); } catch (e) {}
+        veil.style.display = 'flex';
+        setLabel();
+        window.mwPauseTimer = setTimeout(function () { if (window.mwPaused) quit(); }, PAUSE_LIMIT_MS);
+        console.log('\u23F8 Paused (auto-quit in 3 minutes)');
+    }
+    function resume() {
+        if (!window.mwPaused || !window.mainWidget) return;
+        window.mwPaused = false;
+        if (window.mwPauseTimer) { clearTimeout(window.mwPauseTimer); window.mwPauseTimer = null; }
+        try { var sr = window.mainWidget.shadowRoot; if (sr) sr.querySelectorAll('video,audio').forEach(function (m) { m.muted = false; m.volume = 1.0; }); } catch (e) {}
+        try { window.mainWidget.unmute && window.mainWidget.unmute(); } catch (e) {}
+        try { window.mainWidget.micOn && window.mainWidget.micOn(); } catch (e) {}
+        veil.style.display = 'none';
+        setLabel();
+        console.log('\u25B6 Resumed');
+    }
+    function quit() {
+        if (window.mwPauseTimer) { clearTimeout(window.mwPauseTimer); window.mwPauseTimer = null; }
+        window.mwPaused = false;
+        closeBtn.onclick({ stopPropagation: function () {} });
+    }
+    pauseBtn.onclick = function (e) { e.stopPropagation(); if (window.mwPaused) resume(); else pause(); };
+    veil.onclick = function (e) { e.stopPropagation(); resume(); };
+    quitBtn.onclick = function (e) { e.stopPropagation(); quit(); };
+    window.mwPaused = false;
+    setLabel();
+}
+
     function showSplash() {
         const config = window.BotemiaConfig.modules?.splashScreen;
         if (!config || !config.enabled) {
@@ -2413,6 +2481,8 @@
                     e.stopPropagation();
                     if (window.mwEarlyMic) { window.mwEarlyMic.getTracks().forEach(function (t) { t.stop(); }); window.mwEarlyMic = null; }
                     console.log("⏹️ Stop button clicked — actually ending the call this time");
+                    if (window.mwPauseTimer) { clearTimeout(window.mwPauseTimer); window.mwPauseTimer = null; }
+                    window.mwPaused = false;
                     try {
                         window.dailyCallObject?.leave();
                     } catch (err) {
@@ -2428,6 +2498,7 @@
                     showPersistentAvatar();
                 };
                 outer.appendChild(closeBtn);
+                mwAddLiveControls(outer, wrap, closeBtn);
             }
             if (outer) outer.style.display = 'block';
             window.mainWidget.style.display = 'block';
@@ -2446,6 +2517,10 @@
                             var openMsg = window.BotemiaConfig.modules?.splashScreen?.openingMessage;
                             if (openMsg == null) openMsg = "Hello!";
                             var greeting = openMsg ? (prospectName ? openMsg + " My name is " + prospectName + "." : openMsg) : "";
+                            // 12-12p: a returning visitor (talked in the last 7 days) gets a short welcome back, not the full pitch
+                            var mwLast = 0; try { mwLast = Number(localStorage.getItem("mwLastTalk") || 0); } catch (le) {}
+                            if (openMsg && mwLast && (Date.now() - mwLast) < 7 * 24 * 3600 * 1000) greeting = "Hi, I'm back!" + (prospectName ? " My name is " + prospectName + "." : "");
+                            try { localStorage.setItem("mwLastTalk", String(Date.now())); } catch (le) {}
                             if (greeting) await window.mainWidget.sendMessage(greeting);
                             console.log("✅ Tess primed with greeting");
                         }
