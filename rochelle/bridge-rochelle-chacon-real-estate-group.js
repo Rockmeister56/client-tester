@@ -1,5 +1,5 @@
 // Botemia Bridge for Rochelle Chacon Real Estate Group
-// Generated: 12/12/2026, 10:46:50 AM
+// Generated: 12/12/2026, 12:37:26 PM
 // Client ID: rochelle-chacon-real-estate-group
 // Version: 5.8 - LISTENER MODE (FINAL)
 
@@ -23,7 +23,7 @@
                 "triggerPhraseLegacy": "let's get started"
             },
             "emailConfig": {"bridgeMode":"normal","prospectEmailTemplateId":"template_8kx812d","leadEmailTemplateId":"template_uix9cyx","demoMockupUrl":"","loanOfficerEmail":"rochelle@rochellesellsoc.com","ccEmail":"","emailSubject":"New Pre-Qual Lead: {{firstName}} {{lastName}}","clientEmail":"mobilewise.ai@gmail.com","supportPhone":"949-228-5263","emailTriggers":[],"phoneTriggers":[]},
-            "splashScreen": {"serviceLine":"Offering Friendly Customer Service 24/7","presentsText":"Presents:","enabled":true,"agentId":"agent_9c43ad70717e3b22","title":" Rochelle","subtitle":"Your Helpful AI Web Assistant","tessVideoUrl":"https://fcgbusobfdwnpoqyuzoe.supabase.co/storage/v1/object/public/splash-screens/uploads/rochelle-chacon-real-estate-group/1797094211412-lemon-slice_9a1db.mp4","preloaderAudioData":"","tessVideoFit":"cover","tessVideoZoom":100,"tessVideoPosX":0,"tessVideoPosY":7,"tickerKeywords":"What's My Home Worth?, Free Home Valuation, Buying a Home, Selling Your Home, First-Time Buyers, Schedule a Showing, Open Houses This Weekend, New Listings, Relocating Here, Investment Properties, Luxury Homes, New Construction, Downsizing & 55+ Communities, Rentals & Property Management, Get Pre-Approved","tickerSpeed":100,"tickerStyle":{"edge":"#000000","middle":"#0b3838","line":"#20c4c4","text":"#ffffff","icon":"✦"},"gradientCenter":"#b89a72","gradientOuter":"#4a3a26","mobileSheet":{"enabled":true,"gradientTop":"#0f6b6b","gradientBottom":"#000000"},"primaryButton":{"text":"Meet Rochelle,  Your real estate expert :)","gradientTop":"#20c4c4","gradientBottom":"#0e8080","hoverTop":"#24dcdc","hoverBottom":"#108f8f","textColor":"#ffffff"},"secondaryButton":{"text":"Just Browsing","gradientTop":"#3a4050","gradientBottom":"#2a2e3a","hoverTop":"#41485a","hoverBottom":"#303442","textColor":"#ffffff"},"persistentButton":{"enabled":true,"position":"bottom-right","action":"activate-tess","gradientTop":"#f8c400","gradientBottom":"#d4a000"},"branding":{"name":"","logo":"","logoBarBg":"white"}},
+            "splashScreen": {"serviceLine":"Anything you need, I'm always here","presentsText":"Meet:","enabled":true,"agentId":"agent_9c43ad70717e3b22","title":" Rochelle","subtitle":"Here to  Always Help","openingMessage":"Hello!","tessVideoUrl":"https://fcgbusobfdwnpoqyuzoe.supabase.co/storage/v1/object/public/splash-screens/uploads/rochelle-chacon-real-estate-group/1797094211412-lemon-slice_9a1db.mp4","preloaderAudioData":"","tessVideoFit":"cover","tessVideoZoom":100,"tessVideoPosX":0,"tessVideoPosY":7,"tickerKeywords":"What's My Home Worth?, Free Home Valuation, Buying a Home, Selling Your Home, First-Time Buyers, Schedule a Showing, Open Houses This Weekend, New Listings, Relocating Here, Investment Properties, Luxury Homes, New Construction, Downsizing & 55+ Communities, Rentals & Property Management, Get Pre-Approved","tickerSpeed":100,"tickerStyle":{"edge":"#000000","middle":"#0b3838","line":"#20c4c4","text":"#ffffff","icon":"✦"},"gradientCenter":"#148f8f","gradientOuter":"#06363d","mobileSheet":{"enabled":true,"gradientTop":"#0f6b6b","gradientBottom":"#000000"},"primaryButton":{"text":"Meet Rochelle,  Your real estate expert :)","gradientTop":"#20c4c4","gradientBottom":"#0e8080","hoverTop":"#24dcdc","hoverBottom":"#108f8f","textColor":"#ffffff"},"secondaryButton":{"text":"Just Browsing","gradientTop":"#3a4050","gradientBottom":"#2a2e3a","hoverTop":"#41485a","hoverBottom":"#303442","textColor":"#ffffff"},"persistentButton":{"enabled":true,"position":"bottom-right","action":"activate-tess","gradientTop":"#f8c400","gradientBottom":"#d4a000"},"branding":{"name":"","logo":"","logoBarBg":"white"}},
             "smartScreen": {"action":"showBestMatch","images":[]},
             "testimonial": {"groups":[]},
             "videoVault": {"videos":[]},
@@ -2426,8 +2426,10 @@
                         await new Promise(resolve => setTimeout(resolve, 2000));
                         if (typeof window.mainWidget.sendMessage === 'function') {
                             var prospectName = localStorage.getItem("prospectName") || "";
-                            var greeting = prospectName ? "Hi " + prospectName + ", I'm Tess from AdSpend Audit Group. Thanks for checking out your free PPC audit report." : "Hi, I'm Tess from AdSpend Audit Group. Thanks for checking out your free PPC audit report.";
-                            await window.mainWidget.sendMessage(greeting);
+                            var openMsg = window.BotemiaConfig.modules?.splashScreen?.openingMessage;
+                            if (openMsg == null) openMsg = "Hello!";
+                            var greeting = openMsg ? (prospectName ? openMsg + " My name is " + prospectName + "." : openMsg) : "";
+                            if (greeting) await window.mainWidget.sendMessage(greeting);
                             console.log("✅ Tess primed with greeting");
                         }
                             // Keyboard shortcut: Ctrl+X to stop Tess
