@@ -1,5 +1,5 @@
 // Botemia Bridge for Rochelle Chacon Real Estate Group
-// Generated: 12/12/2026, 1:40:36 PM
+// Generated: 12/12/2026, 1:54:34 PM
 // Client ID: rochelle-chacon-real-estate-group
 // Version: 5.8 - LISTENER MODE (FINAL)
 
@@ -187,8 +187,7 @@
                 /* Dropped her down 5px on mobile too */
                 top: 45px !important; 
                 left: -2px !important; 
-                /* 12-12m: -20px left/up so the real phone matches the dashboard preview */
-                transform: translate(calc(-15px + var(--mw-live-mx, 0px)), calc(-20px + var(--mw-live-my, 0px))) scale(var(--mw-live-mscale, 1)) !important;
+                transform: translate(calc(5px + var(--mw-live-mx, 0px)), var(--mw-live-my, 0px)) scale(var(--mw-live-mscale, 1)) !important;
                 zoom: 0.90;
             }
         }
@@ -1979,8 +1978,8 @@
         widget.setAttribute('custom-minimized-width', '144');
         widget.setAttribute('custom-minimized-height', '216');
         const isDesktop = window.innerWidth >= 900;
-        widget.setAttribute('custom-active-width', isDesktop ? '275' : '180');
-        widget.setAttribute('custom-active-height', isDesktop ? '400' : '270');
+        widget.setAttribute('custom-active-width', isDesktop ? '275' : '160');
+        widget.setAttribute('custom-active-height', isDesktop ? '400' : '240');
         widget.setAttribute('show-minimize-button', 'true');
         widget.id = 'main-widget';
         widget.style.display = 'none';
